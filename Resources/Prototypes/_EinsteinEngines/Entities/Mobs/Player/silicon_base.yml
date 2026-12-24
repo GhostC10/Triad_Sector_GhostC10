@@ -83,7 +83,7 @@
   - type: Deathgasp
     prototype: SiliconDeathgasp
     needsCritical: true # Mono
-    - type: MobState
+  - type: MobState
     allowedStates:
     - Alive
     - Dead
