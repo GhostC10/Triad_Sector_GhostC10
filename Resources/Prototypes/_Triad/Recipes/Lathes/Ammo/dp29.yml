@@ -1,0 +1,10 @@
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: MagazineDP29FMJ
+  categories:
+  - FMJAmmo
+  - Ammo
+  abstract: true
+  materials:
+    Steel: 1725
+
