@@ -4,7 +4,6 @@
   categories:
   - FMJAmmo
   - Ammo
-  abstract: true
   materials:
     Steel: 1725
 
